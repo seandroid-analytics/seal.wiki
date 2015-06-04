@@ -11,4 +11,4 @@ Right clicking on a file brings up a menu that allows the user to copy selected 
 The `Processes` tab allows the user to filter processes on the device by file (or path) that they can access. If the filter string is a file, the text box will show a list of processes that can access it. If the filter string is a path, the text box will show - for every file or directory under that path - a list of processes that can access it.
 Right clicking on a process brings up a menu that allows the user to copy selected text, or find all files that the selected process can access.
 
-[![sealx-processes](img/sealx-processes.png "Processes") ](sealx-processes.png "Processes")
+[![sealx-processes](img/sealx-processes.png "Processes") ](img/sealx-processes.png "Processes")
