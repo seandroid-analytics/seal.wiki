@@ -25,7 +25,7 @@ The tool offers functionality through a set of subcommands. The current ones are
 * [files](#files) - list files on the device, optionally filtering to show only files a specific process has access to
 * [processes](#processes) - list processes on the device, optionally filtering to show only processes that have access to a specific file/path
 
-A graphical frontend to the SEAL library is available as [SEALX](sealx).
+A graphical frontend to the SEALv1 tool is available as [SEALX](sealx). An equivalent graphical tool for SEALv2 is in the works.
 
 ## polinfo
 The `polinfo` tool shows policy statistics (like `seinfo --stats` from [SEtools](https://github.com/TresysTechnology/setools3/wiki#secmds)), from a connected device or a provided policy file.
